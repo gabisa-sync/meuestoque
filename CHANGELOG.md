@@ -5,6 +5,30 @@ Todas as mudanças notáveis deste projeto serão documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/),
 e este projeto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
+## [1.30.0](https://github.com/gabisa-sync/meuestoque/compare/v1.29.0...v1.30.0) (2026-12-02)
+
+### ✨ Features
+
+* **arch:** formaliza ADR 0002 de ledger temporal imutável e consulta time-travel get_stock_as_of (Closes [#70](https://github.com/gabisa-sync/meuestoque/issues/70)) ([#72](https://github.com/gabisa-sync/meuestoque/issues/72)) ([3527eb4](https://github.com/gabisa-sync/meuestoque/commit/3527eb4cc567ef89767d6dc0c645f1dcb21c6a59))
+* **freezer:** nova aba de Produtos Congelados e mapeamento completo de conservação a frio ([#76](https://github.com/gabisa-sync/meuestoque/issues/76)) ([6997077](https://github.com/gabisa-sync/meuestoque/commit/6997077acb8ab38971426d298f7efea5f3a75321)), closes [#62](https://github.com/gabisa-sync/meuestoque/issues/62) [#62](https://github.com/gabisa-sync/meuestoque/issues/62) [#62](https://github.com/gabisa-sync/meuestoque/issues/62)
+* **price-alarm:** adiciona alarme de preço para itens da lista e estoque ([#74](https://github.com/gabisa-sync/meuestoque/issues/74)) ([bf09d5e](https://github.com/gabisa-sync/meuestoque/commit/bf09d5e2b96b183945de0cf19b126ce032487b59)), closes [#69](https://github.com/gabisa-sync/meuestoque/issues/69) [#69](https://github.com/gabisa-sync/meuestoque/issues/69)
+
+### 🐛 Bug Fixes
+
+* **ci:** corrige falhas pré-existentes de E2E, inspeção de schema e sync do fork na main ([#75](https://github.com/gabisa-sync/meuestoque/issues/75)) ([cd8dd20](https://github.com/gabisa-sync/meuestoque/commit/cd8dd200f533a3117b67fd0087e89a3dafca4e5a))
+* **ci:** corrigir quebras do Release & Deploy no Node 24, SUPABASE_DB_URL e VERCEL_PROJECT_ID ([#73](https://github.com/gabisa-sync/meuestoque/issues/73)) ([6d2de21](https://github.com/gabisa-sync/meuestoque/commit/6d2de217e74eb45bcf8c9815c02ddee34d070ab9))
+
+### 🧱 CI/CD
+
+* **deploy:** configure automated fork sync and backup Vercel deploy ([5f68fc5](https://github.com/gabisa-sync/meuestoque/commit/5f68fc5d05fa8cc80984df463d1fa74e7e5acb9a))
+
+### 🔧 Chores
+
+* **release:** 1.30.0 [skip ci] ([15c3bd3](https://github.com/gabisa-sync/meuestoque/commit/15c3bd3130116ff3cbcf3d40aa36a694783d12d1))
+* **release:** 1.30.1 [skip ci] ([ab30cfa](https://github.com/gabisa-sync/meuestoque/commit/ab30cfa4aac5bc9aef1e3703e62de834bdcc6744))
+* **release:** 1.31.0 [skip ci] ([1826df6](https://github.com/gabisa-sync/meuestoque/commit/1826df641c61697345fe3e33614ddddc5ee2e466))
+* **release:** 1.31.1 [skip ci] ([502f5e8](https://github.com/gabisa-sync/meuestoque/commit/502f5e85f57d38d2a54c2d0d937656e831a3cf44))
+
 ## [1.31.1](https://github.com/ApenasGabs/meuestoque/compare/v1.31.0...v1.31.1) (2026-12-02)
 
 ### 🐛 Bug Fixes
