@@ -5,6 +5,82 @@ Todas as mudanças notáveis deste projeto serão documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/),
 e este projeto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
+## [1.30.0](https://github.com/gabisa-sync/meuestoque/compare/v1.29.0...v1.30.0) (2026-12-09)
+
+### ✨ Features
+
+* **arch:** formaliza ADR 0002 de ledger temporal imutável e consulta time-travel get_stock_as_of (Closes [#70](https://github.com/gabisa-sync/meuestoque/issues/70)) ([#72](https://github.com/gabisa-sync/meuestoque/issues/72)) ([3527eb4](https://github.com/gabisa-sync/meuestoque/commit/3527eb4cc567ef89767d6dc0c645f1dcb21c6a59))
+* **auth,group,profile:** ✨ auth centralizado com toggle senha, Sair destrutivo e useAppMode (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([ffb62d4](https://github.com/gabisa-sync/meuestoque/commit/ffb62d46abf730362caeaa2e6cd6900ffb728ade))
+* **freezer:** nova aba de Produtos Congelados e mapeamento completo de conservação a frio ([#76](https://github.com/gabisa-sync/meuestoque/issues/76)) ([6997077](https://github.com/gabisa-sync/meuestoque/commit/6997077acb8ab38971426d298f7efea5f3a75321)), closes [#62](https://github.com/gabisa-sync/meuestoque/issues/62) [#62](https://github.com/gabisa-sync/meuestoque/issues/62) [#62](https://github.com/gabisa-sync/meuestoque/issues/62)
+* **list:** ✨ enxuga acoes do topo, oculta pills vazios e usa icones lineares (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([5982f44](https://github.com/gabisa-sync/meuestoque/commit/5982f4412b43da9fd8605f7a389e524d47985415))
+* **mcp:** ✨ suportar perfis sob demanda e structuredContent padronizado (Pacote 3/3) ([#92](https://github.com/gabisa-sync/meuestoque/issues/92)) ([92b5505](https://github.com/gabisa-sync/meuestoque/commit/92b5505f17b7a66a435b66d64aa73e6d10da71d4))
+* **mcp:** adicionar tools MCP para Produtos Congelados (freezer_items) ([#85](https://github.com/gabisa-sync/meuestoque/issues/85)) ([f8cef1a](https://github.com/gabisa-sync/meuestoque/commit/f8cef1a6f8932f79c747c402e13004b2030d729e)), closes [#84](https://github.com/gabisa-sync/meuestoque/issues/84) [#84](https://github.com/gabisa-sync/meuestoque/issues/84) [#84](https://github.com/gabisa-sync/meuestoque/issues/84)
+* **mcp:** busca, paginação, modo compacto, get_context e list_id na lista vazia (Pacote 2/3) ([#91](https://github.com/gabisa-sync/meuestoque/issues/91)) ([7bc619b](https://github.com/gabisa-sync/meuestoque/commit/7bc619bff54f8f1a246bf00b608c12331008a213))
+* **nav:** ✨ bottom bar simetrica, nav desktop no Navbar e touch targets 44px (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([c46ca05](https://github.com/gabisa-sync/meuestoque/commit/c46ca05290afe784f87339aca375b8e413696645))
+* **price-alarm:** adiciona alarme de preço para itens da lista e estoque ([#74](https://github.com/gabisa-sync/meuestoque/issues/74)) ([bf09d5e](https://github.com/gabisa-sync/meuestoque/commit/bf09d5e2b96b183945de0cf19b126ce032487b59)), closes [#69](https://github.com/gabisa-sync/meuestoque/issues/69) [#69](https://github.com/gabisa-sync/meuestoque/issues/69)
+
+### 🐛 Bug Fixes
+
+* 🐛 corrigir queries Supabase (PGRST201 e loja_nome) ([#82](https://github.com/gabisa-sync/meuestoque/issues/82)) ([387416f](https://github.com/gabisa-sync/meuestoque/commit/387416fc79088e4a713090c51e7237d0b561179d))
+* 🐛 libera scroll do body ao fechar Modal por ESC ou voltar do Android (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([a820e2d](https://github.com/gabisa-sync/meuestoque/commit/a820e2da3832df6c2e1829c1c8207ffe8a3be21e))
+* 🐛 move CSS legado do index.css para [@layer](https://github.com/layer) e remove width 100vw (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([f5ef422](https://github.com/gabisa-sync/meuestoque/commit/f5ef4223858cea85f408f4c5e853810f02566432)), closes [html/body/#root](https://github.com/html/body//issues/root) [#e5e0d8](https://github.com/gabisa-sync/meuestoque/issues/e5e0d8)
+* 🐛 safe-area da barra inferior, min-h-screen duplicado e h1 sem estilo (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([14c1d62](https://github.com/gabisa-sync/meuestoque/commit/14c1d625e0485e496a4d039c1a9ebd1d86d47ac8))
+* **auth,profile:** 🐛 corrida pos-login, fallback/migration de profiles e changelog seguro (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([7ea4148](https://github.com/gabisa-sync/meuestoque/commit/7ea4148370749ca941120e3cdd1e13d037ef6727))
+* **ci:** corrige falhas pré-existentes de E2E, inspeção de schema e sync do fork na main ([#75](https://github.com/gabisa-sync/meuestoque/issues/75)) ([cd8dd20](https://github.com/gabisa-sync/meuestoque/commit/cd8dd200f533a3117b67fd0087e89a3dafca4e5a))
+* **ci:** corrigir quebras do Release & Deploy no Node 24, SUPABASE_DB_URL e VERCEL_PROJECT_ID ([#73](https://github.com/gabisa-sync/meuestoque/issues/73)) ([6d2de21](https://github.com/gabisa-sync/meuestoque/commit/6d2de217e74eb45bcf8c9815c02ddee34d070ab9))
+* **freezer,history:** 🐛 contraste de Descartar, mt-auto, datas DD/MM/YYYY e edicao colapsavel (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([548fce6](https://github.com/gabisa-sync/meuestoque/commit/548fce6bd15517ad47ba16904568d44b1eb81d68))
+* **list:** 🐛 parser pt-BR com virgula, quebra do lapis, formatacao BRL e toast compacto (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([36e0ff4](https://github.com/gabisa-sync/meuestoque/commit/36e0ff452758cb5767a62d9f109acbe4697c7998))
+* **mcp:** 🐛 reutilizar client anon Supabase, melhorar log de auth e ajustar limite de RAM ([#81](https://github.com/gabisa-sync/meuestoque/issues/81)) ([9a5c5ae](https://github.com/gabisa-sync/meuestoque/commit/9a5c5ae60719c0708ceef89e5f8e91a1b636cca7))
+* **mcp:** hardening consolidado pós-auditoria retroativa (APE-1074) ([#93](https://github.com/gabisa-sync/meuestoque/issues/93)) ([65bc573](https://github.com/gabisa-sync/meuestoque/commit/65bc573184be31aa518d1093749a0f2057571c67))
+* **mcp:** standardize isError responses, annotations, Zod limits, and dry_run (Pacote 1/3) ([#90](https://github.com/gabisa-sync/meuestoque/issues/90)) ([87c65eb](https://github.com/gabisa-sync/meuestoque/commit/87c65ebebb1f52bb05ff178a714f644e9a1f9031))
+* **nfce:** restaurar consulta pública de NFC-e da SEFAZ-SP no servidor Dell ([#80](https://github.com/gabisa-sync/meuestoque/issues/80)) ([42a24b3](https://github.com/gabisa-sync/meuestoque/commit/42a24b3e3c9529b7c42576a3e94aee6652f1b516))
+* **stock:** 🐛 elimina dupla contagem, corrige barra verde e adiciona filtro Vencendo (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([a46e3b7](https://github.com/gabisa-sync/meuestoque/commit/a46e3b7b8dfce42bb2597697a70bdb08dedda58c))
+* **theme:** 🐛 unifica DEFAULT_THEME, isola override WCAG e melhora ThemeSelector (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([f7fde73](https://github.com/gabisa-sync/meuestoque/commit/f7fde7340bdbfda492903b3fc6173a312c9ba4bf))
+* **ui:** 🐛 acessibilidade em Drawer/Input/Toast, ref-count scroll lock e Analytics condicional (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([a3df78b](https://github.com/gabisa-sync/meuestoque/commit/a3df78b2691ad574f99f3cd1cf337af7e46ddcd9))
+* **ui:** 🐛 temas, contraste WCAG, navegação responsiva e touch targets (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([#96](https://github.com/gabisa-sync/meuestoque/issues/96)) ([6be37ea](https://github.com/gabisa-sync/meuestoque/commit/6be37ea9e89248676eb0a9979f9c6a75c2105100))
+* **ux:** 🐛 ajusta respiro de cards, microcopy contextual e alinhamentos finais (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([ecf0b8a](https://github.com/gabisa-sync/meuestoque/commit/ecf0b8aec8d314bed8b833674f26f705b2c01f15))
+* **ux:** 🐛 fase 2 CSS legado, a11y base e correções P0 (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([#95](https://github.com/gabisa-sync/meuestoque/issues/95)) ([028bca1](https://github.com/gabisa-sync/meuestoque/commit/028bca12b6ec074be2c681678f6891ad7aa03a87))
+* **ux:** 🐛 polimento visual, respiro de cards e microcopy contextual (Closes [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([#97](https://github.com/gabisa-sync/meuestoque/issues/97)) ([b77deaa](https://github.com/gabisa-sync/meuestoque/commit/b77deaa2c17a7eafeea0b832b4fb103ea7ad7c3b))
+
+### 📚 Documentation
+
+* 📚 registra correcoes da Fase 2 da auditoria visual no AI_KNOWLEDGE_BASE (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([b7e9f46](https://github.com/gabisa-sync/meuestoque/commit/b7e9f4609043ff077088443e1f009146b9d30161))
+
+### ♻️ Refactoring
+
+* **ui:** ♻️ atende apontamentos do agent-standards em Modal.test e Drawer (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([09c5683](https://github.com/gabisa-sync/meuestoque/commit/09c568387ec1c4a1fe4dd24473e1fe35abc8f0ab))
+
+### 🧪 Tests
+
+* 🧪 corrige corrida pos-login e seletores desatualizados no e2e autenticado (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([b276945](https://github.com/gabisa-sync/meuestoque/commit/b276945c037d71ee4afc8b14e572d144811f97b0))
+* **e2e:** 🧪 atualiza seletores legados de login e navbar pós-auditoria UX (Refs [#98](https://github.com/gabisa-sync/meuestoque/issues/98)) ([#99](https://github.com/gabisa-sync/meuestoque/issues/99)) ([77edd4d](https://github.com/gabisa-sync/meuestoque/commit/77edd4dfa87d48c7e843dbd3c7da16f855c5ac5c))
+* **mcp:** 🧪 atender apontamentos do review no PR [#81](https://github.com/gabisa-sync/meuestoque/issues/81) ([#83](https://github.com/gabisa-sync/meuestoque/issues/83)) ([9d26b36](https://github.com/gabisa-sync/meuestoque/commit/9d26b3626be3db0ad299d955853ded704dbbd82c))
+* **theme:** 🧪 cobre busca, agrupamento e fechamento do ThemeSelector (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([1fa1187](https://github.com/gabisa-sync/meuestoque/commit/1fa1187cf9d9721308008e4cea666d8dd058cad7))
+* **ui:** 🧪 adiciona data-testid nos novos botoes interativos (Refs [#94](https://github.com/gabisa-sync/meuestoque/issues/94)) ([1873f11](https://github.com/gabisa-sync/meuestoque/commit/1873f1153077e91a7139d8e9888a7b870a42b5d5))
+
+### 🧱 CI/CD
+
+* **deploy:** configure automated fork sync and backup Vercel deploy ([5f68fc5](https://github.com/gabisa-sync/meuestoque/commit/5f68fc5d05fa8cc80984df463d1fa74e7e5acb9a))
+
+### 🔧 Chores
+
+* **release:** 1.30.0 [skip ci] ([15c3bd3](https://github.com/gabisa-sync/meuestoque/commit/15c3bd3130116ff3cbcf3d40aa36a694783d12d1))
+* **release:** 1.30.1 [skip ci] ([ab30cfa](https://github.com/gabisa-sync/meuestoque/commit/ab30cfa4aac5bc9aef1e3703e62de834bdcc6744))
+* **release:** 1.31.0 [skip ci] ([1826df6](https://github.com/gabisa-sync/meuestoque/commit/1826df641c61697345fe3e33614ddddc5ee2e466))
+* **release:** 1.31.1 [skip ci] ([502f5e8](https://github.com/gabisa-sync/meuestoque/commit/502f5e85f57d38d2a54c2d0d937656e831a3cf44))
+* **release:** 1.32.0 [skip ci] ([f6365e3](https://github.com/gabisa-sync/meuestoque/commit/f6365e30b88bbef3057453ddb21712cdb5702979))
+* **release:** 1.32.1 [skip ci] ([5f66781](https://github.com/gabisa-sync/meuestoque/commit/5f667816139ebdd24419378bc829969d14e78c0d))
+* **release:** 1.32.2 [skip ci] ([35aa226](https://github.com/gabisa-sync/meuestoque/commit/35aa2269e71ca8861a0e055c98363b1eeb618ddf))
+* **release:** 1.32.3 [skip ci] ([52ab184](https://github.com/gabisa-sync/meuestoque/commit/52ab1842f0abae66fe1f2410ca17f68711f28a81))
+* **release:** 1.33.0 [skip ci] ([29f83f1](https://github.com/gabisa-sync/meuestoque/commit/29f83f18cca5374f065675b72e479a1844d9f66b))
+* **release:** 1.33.1 [skip ci] ([1443186](https://github.com/gabisa-sync/meuestoque/commit/14431869416c9bd6b0d8f57e2c88a4cc9f44b279))
+* **release:** 1.34.0 [skip ci] ([c5b9415](https://github.com/gabisa-sync/meuestoque/commit/c5b94158c853fd3b731f3a80fd6a25152b83e5f9))
+* **release:** 1.35.0 [skip ci] ([eae1005](https://github.com/gabisa-sync/meuestoque/commit/eae10056361abe3f1b14736cea1582734a256e26))
+* **release:** 1.35.1 [skip ci] ([69e3597](https://github.com/gabisa-sync/meuestoque/commit/69e3597a53c489ed93f26843f4393ac410d56ae8))
+* **release:** 1.35.2 [skip ci] ([40e462f](https://github.com/gabisa-sync/meuestoque/commit/40e462f400b2a0590f1d0f9f95c6d24e9c4e5a4a))
+* **release:** 1.36.0 [skip ci] ([38ec102](https://github.com/gabisa-sync/meuestoque/commit/38ec10283dc19029020ab30f5e5aac61acfae732))
+* **release:** 1.37.0 [skip ci] ([a4142f1](https://github.com/gabisa-sync/meuestoque/commit/a4142f1c62779115feced74b140ab860511e6779))
+
 ## [1.37.0](https://github.com/ApenasGabs/meuestoque/compare/v1.36.0...v1.37.0) (2026-12-09)
 
 ### ✨ Features
